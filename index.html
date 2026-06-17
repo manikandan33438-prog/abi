@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abi Thango ❤️</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;}
+html{scroll-behavior:smooth;}
+
+body{
+ background:linear-gradient(135deg,#ff6b9d,#ff8fab);
+ color:white;
+ text-align:center;
+ overflow-x:hidden;
+}
+
+section{
+ min-height:100vh;
+ padding:60px 20px;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+}
+
+h1{font-size:3rem;margin-bottom:20px;}
+h2{margin-bottom:15px;}
+
+.btn{
+ padding:12px 25px;
+ background:white;
+ color:#ff4d88;
+ border:none;
+ border-radius:30px;
+ cursor:pointer;
+ font-size:16px;
+ font-weight:bold;
+}
+
+.card{
+ max-width:800px;
+ background:rgba(255,255,255,0.15);
+ padding:25px;
+ border-radius:20px;
+ backdrop-filter:blur(10px);
+}
+
+.gallery{
+ display:flex;
+ flex-wrap:wrap;
+ justify-content:center;
+ gap:15px;
+}
+
+.gallery img{
+ width:220px;
+ height:300px;
+ object-fit:cover;
+ border-radius:20px;
+ box-shadow:0 0 15px rgba(255,255,255,.5);
+ transition:.3s;
+}
+
+.gallery img:hover{
+ transform:scale(1.05);
+}
+
+#pickup{
+ font-size:22px;
+ margin-top:20px;
+ font-weight:bold;
+}
+
+.heart{
+ position:fixed;
+ top:-10px;
+ font-size:20px;
+ animation:fall linear infinite;
+}
+
+@keyframes fall{
+ from{
+  transform:translateY(-10vh);
+ }
+ to{
+  transform:translateY(110vh);
+ }
+}
+</style>
+</head>
+<body>
+
+<section>
+<h1>❤️ Welcome Abi Thango ❤️</h1>
+<p>Created with Love by Manikandan 💖</p>
+<br>
+<a href="#story"><button class="btn">Enter Our Love Story ❤️</button></a>
+</section>
+
+<section id="story">
+<div class="card">
+<h2>☕ Our First Meeting</h2>
+<p>
+College canteen-la nadandha andha first meeting...
+oru simple moment dhaan.
+Aana andha moment en life-la
+marakka mudiyadha memory-a maariduchu. ❤️
+
+Appo theriyala...
+andha meeting dhaan ivlo azhagana journey-ku aarambam nu.
+</p>
+</div>
+</section>
+
+<section>
+<h2>📸 Our Memories</h2>
+<div class="gallery">
+<img src="photo1.jpg.jpeg">
+<img src="photo2.jpg.jpeg">
+<img src="photo3.jpg.jpeg">
+<img src="photo4.jpg.jpeg">
+</div>
+</section>
+
+<section>
+<div class="card">
+<h2>💕 Pickup Lines 💕</h2>
+
+<button class="btn" onclick="line()">Generate Love Line ❤️</button>
+
+<p id="pickup"></p>
+</div>
+</section>
+
+<section>
+<div class="card">
+<h2>💌 Love Letter</h2>
+
+<p>
+Dear Abi Thango ❤️,
+
+College canteen-la aarambicha namma story,
+innikku en life-la romba special chapter-a irukku.
+
+Un sirippu, un care, un support...
+ellame enakku romba precious.
+
+Thank you for being part of my life.
+
+I Love You Forever ❤️
+
+- Yours,
+Manikandan
+</p>
+</div>
+</section>
+
+<section>
+<h1>🌹 I Love You Abi Thango 🌹</h1>
+<h2>Forever Yours, Manikandan ❤️</h2>
+</section>
+
+<script>
+
+const lines=[
+"Abi Thango, nee en life-ku vandha best gift ❤️",
+"College canteen-la coffee thedi ponen, aana love kidaichiduchu ❤️",
+"Un sirippu dhaan en daily recharge ❤️",
+"En heart-ku owner yaar-na adhu nee dhaan ❤️",
+"Google-kitta answer irukkalam, aana happiness un kitta dhaan ❤️",
+"Every heartbeat of mine whispers Abi Thango ❤️"
+];
+
+function line(){
+ let r=Math.floor(Math.random()*lines.length);
+ document.getElementById("pickup").innerHTML=lines[r];
+}
+
+for(let i=0;i<30;i++){
+ let heart=document.createElement("div");
+ heart.className="heart";
+ heart.innerHTML="❤️";
+ heart.style.left=Math.random()*100+"%";
+ heart.style.animationDuration=(5+Math.random()*5)+"s";
+ document.body.appendChild(heart);
+}
+
+</script>
+
+</body>
+</html>
